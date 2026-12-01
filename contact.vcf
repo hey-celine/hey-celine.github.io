@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:Kesraoui;Céline;;;
+FN;CHARSET=UTF-8:Céline Kesraoui
+TITLE;CHARSET=UTF-8:Master Finance des Banques et Assurances
+TEL;TYPE=CELL:+213540720736
+EMAIL;TYPE=INTERNET:celinekesraoui53@gmail.com
+URL:https://hey-celine.github.io/
+URL;TYPE=LinkedIn:https://www.linkedin.com/in/celine-kesraoui-74bb28355/
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/celine-kesraoui-74bb28355/
+ADR;TYPE=HOME;CHARSET=UTF-8:;;;Tizi Ouzou;;;Algérie
+NOTE;CHARSET=UTF-8:Audit, comptabilité, analyse financière. CV : https://hey-celine.github.io/
+END:VCARD
